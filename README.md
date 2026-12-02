@@ -1,5 +1,7 @@
 # ARGUS
 
+[팀 원본 저장소](https://github.com/skala-mini-project-web/mini-project)에서 포크한 김지원의 작업 기록입니다.
+
 ## 금융상품 판매 리스크 사전검증 AI 플랫폼
 
 ![ARGUS 메인 화면](docs/assets/argus-main-page.gif)
@@ -9,6 +11,11 @@
 - 구성: Vue 3 SPA, Spring Boot backend, FastAPI AI service, PostgreSQL + pgvector, Ollama
 - 실행 형태: 단일 업무 backend와 독립 AI service를 Docker Compose로 구동
 - MSA, 원격 운영 서비스, 실제 금융·법률 자문 서비스가 아님
+
+## 김지원의 기여
+
+- PM과 API 설계를 맡아 FastAPI 분석 서비스의 요청·응답 계약과 Mock 응답을 구현했습니다. 팀이 실제 모델 연결 전에도 입력에 따른 분석 결과를 확인할 수 있도록 계약 테스트를 추가했습니다. [Mock 계약 테스트](https://github.com/skala-mini-project-web/mini-project/commit/a279d043deba80534249615d15efe005c4502045)
+- 프론트엔드와 백엔드, AI 서비스를 함께 실행하도록 Docker Compose를 구성하고 컨테이너 안에서 AI 서비스에 연결하는 설정을 추가했습니다. [통합 실행 구성](https://github.com/skala-mini-project-web/mini-project/commit/6e9d49fb99e919d0a929ea7e1a56c8033f1db5da)
 
 ## 요약
 
